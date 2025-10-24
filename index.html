@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Regra de Três</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Calculadora de Regra de Três (Direta)</h1>
+    <p>Insira três valores para calcular o quarto (d). Fórmula: a/b = c/d ⇒ d = (b * c) / a</p>
+    
+    <label for="a">Valor a:</label>
+    <input type="number" id="a" placeholder="Ex: 2" step="any">
+    
+    <label for="b">Valor b:</label>
+    <input type="number" id="b" placeholder="Ex: 4" step="any">
+    
+    <label for="c">Valor c:</label>
+    <input type="number" id="c" placeholder="Ex: 10" step="any">
+    
+    <button onclick="calcularRegraDeTres()">Calcular</button>
+    
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
